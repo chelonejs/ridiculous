@@ -144,3 +144,4 @@ src/generated/
 # Brainstorming session content (Visual Companion mockups)
 .superpowers/
 .claude/worktrees
+.DS_Store
